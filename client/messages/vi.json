@@ -1,0 +1,10 @@
+{
+  "HomePage": {
+    "title": "Nhà hàng Big Boy"
+  },
+  "SwitchLanguage":{
+    "title":"Chuyển ngôn ngữ",
+    "en":"Tiếng anh",
+    "vi":"Tiếng việt"
+  }
+}
